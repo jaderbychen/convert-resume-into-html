@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan — Resume (example)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 11pt;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: #000;
+      background: #fff;
+      width: 210mm;
+      margin: 0 auto;
+      padding: 6mm 9.5mm 12.7mm;
+    }
+
+    .header { text-align: center; margin-bottom: 2px; }
+    .header h1 {
+      font-size: 18pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      line-height: 1;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    .header .contact { font-size: 11pt; margin: 0; }
+    .header .contact a { color: #000; text-decoration: underline; }
+
+    h2 {
+      display: block;
+      font-size: 11pt;
+      font-weight: 700;
+      text-align: center;
+      text-transform: uppercase;
+      border-top: 1px solid #000;
+      border-bottom: 1px solid #000;
+      padding: 2px 0;
+      margin-top: 3px;
+      margin-bottom: 3px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 1px;
+    }
+    .entry-left { font-weight: bold; }
+    .entry-left .loc { font-weight: normal; font-style: italic; }
+    .entry-right { text-align: right; white-space: nowrap; font-weight: bold; }
+
+    .role-desc { font-style: italic; margin-bottom: 1px; }
+    .role-line { margin-left: 18px; margin-bottom: 1px; }
+
+    ul { list-style: disc; padding-left: 20px; margin-top: 1px; margin-bottom: 3px; }
+    ul li { margin-bottom: 2px; }
+
+    .section { margin-bottom: 3px; margin-top: 2px; }
+
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { width: 210mm; margin: 0; padding: 6mm 9.5mm 12.7mm; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Alex Morgan</h1>
+    <p class="contact">
+      (555) 123-4567 &bull;
+      <a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a> &bull;
+      <a href="https://linkedin.com/in/example" target="_blank">linkedin.com/in/example</a>
+    </p>
+  </div>
+
+  <h2>Education</h2>
+
+  <div class="section">
+    <div class="entry-header">
+      <span class="entry-left">Example University, Graduate School of Business</span>
+      <span class="entry-right">May 2026</span>
+    </div>
+    <p class="role-desc">Master of Business Administration</p>
+    <ul>
+      <li>Recipient of merit-based fellowship; member of Tech Club and Product Management Club</li>
+      <li>Selected for student leadership program focused on cross-functional collaboration</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="entry-header">
+      <span class="entry-left">Example State University, <span class="loc">Springfield, USA</span></span>
+      <span class="entry-right">May 2019</span>
+    </div>
+    <p class="role-desc">Bachelor of Science, Computer Science &amp; Economics</p>
+    <ul>
+      <li>Graduated with honors; teaching assistant for two undergraduate algorithm courses</li>
+    </ul>
+  </div>
+
+  <h2>Experience</h2>
+
+  <div class="section">
+    <div class="entry-header">
+      <span class="entry-left">Acme Corporation, <span class="loc">San Francisco, CA</span></span>
+      <span class="entry-right">2022 &ndash; 2024</span>
+    </div>
+    <p class="role-desc">Senior Product Manager</p>
+    <ul>
+      <li>Led a cross-functional team of 8 to launch a new analytics platform, growing monthly active users from 0 to 50k in the first six months</li>
+      <li>Defined and shipped the product roadmap for the AI-assistant feature set; reduced average time-to-insight by 40%</li>
+      <li>Partnered with engineering and design to A/B test onboarding variants, improving activation rate by 22%</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="entry-header">
+      <span class="entry-left">Globex, <span class="loc">Remote</span></span>
+      <span class="entry-right">2019 &ndash; 2022</span>
+    </div>
+    <p class="role-desc">Product Manager, Growth</p>
+    <ul>
+      <li>Owned end-to-end execution of the referral program; drove a 3&times; increase in viral coefficient over 12 months</li>
+      <li>Built a SQL-based dashboard for funnel analytics that became the company-wide source of truth for growth metrics</li>
+      <li>Ran 30+ experiments across pricing, packaging, and acquisition channels; codified learnings in an internal playbook</li>
+    </ul>
+  </div>
+
+  <h2>Additional</h2>
+
+  <ul>
+    <li><strong>Skills:</strong> SQL, Python, Figma, Jira, Confluence, A/B testing, user research</li>
+    <li><strong>Languages:</strong> English (native), Spanish (conversational)</li>
+    <li><strong>Interests:</strong> Long-distance running, board games, amateur photography</li>
+  </ul>
+
+</body>
+</html>
